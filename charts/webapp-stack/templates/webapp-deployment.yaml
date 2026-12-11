@@ -5,6 +5,7 @@ metadata:
   namespace: {{ .Release.Namespace }}
 spec:
   replicas: {{ .Values.app.replicaCount }}
+  pre: 30
   strategy:
     type: RollingUpdate
     rollingUpdate:
